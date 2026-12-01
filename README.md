@@ -8,7 +8,7 @@ This treats exactly the case (m, n, t) = (3, 4, 3) of [Bennett et al., Question 
 
 Conjecture Lab used AI to develop and formalize the proof. Henry Van Ness configured the lab and approved this release.
 
-[Conjecture Lab public index](https://github.com/henryvn27/conjecture-lab-research) · [Conjecture Lab on the portfolio](https://henryvanness.com/conjecture-lab)
+[Conjecture Lab public index](https://github.com/henryvn27/conjecture-lab-research) · [Read the paper on the portfolio](https://henryvanness.com/conjecture-lab/papers/k34-flexibility) · [Portfolio verification page](https://henryvanness.com/conjecture-lab/papers/k34-flexibility/verification)
 
 <details>
 <summary>Paper preview: first two pages of four</summary>
